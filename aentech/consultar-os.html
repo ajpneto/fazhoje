@@ -26,24 +26,38 @@
 
     <style>
         body {
-            font-family: 'Poppins', sans-serif;
-            background-color: #f8fafc;
-            color: #1e293b;
+            font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+            background-color: #F4F6F8;
+            color: #1F2429;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
         }
 
         .brand-accent {
-            color: #d9534f;
+            color: #52AEEB;
         }
 
         .hero-banner {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            background: linear-gradient(135deg, #1C2024 0%, #2B3035 55%, #3C4145 100%);
             color: #fff;
             padding: 40px 0 60px;
             text-align: center;
-            border-bottom: 4px solid #d9534f;
+            border-bottom: 4px solid #C89B62;
+        }
+
+        .btn-lab-primary {
+            background-color: #2B84C4;
+            border-color: #2B84C4;
+            color: #fff;
+        }
+        .btn-lab-primary:hover {
+            background-color: #216FA8;
+            border-color: #216FA8;
+            color: #fff;
+        }
+        .text-lab-accent {
+            color: #2B84C4 !important;
         }
 
         .search-card {
@@ -99,7 +113,7 @@
         }
 
         .timeline-step.active .timeline-step-icon {
-            background-color: #2563eb;
+            background-color: #2B84C4;
             color: #fff;
         }
 
@@ -115,7 +129,7 @@
         }
 
         .timeline-step.active .timeline-step-title {
-            color: #2563eb;
+            color: #2B84C4;
             font-weight: 700;
         }
 
@@ -142,8 +156,9 @@
 
         footer {
             margin-top: auto;
-            background-color: #0f172a;
-            color: #94a3b8;
+            background-color: #1C2024;
+            color: #9BA3AA;
+            border-top: 3px solid #C89B62;
             padding: 24px 0;
             font-size: 13px;
         }
@@ -152,7 +167,7 @@
 <body>
 
     <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #1C2024;">
         <div class="container">
             <a class="navbar-brand fw-bold d-flex align-items-center" href="https://fazhoje.com/aentech/">
                 <i class="fas fa-screwdriver-wrench brand-accent me-2"></i>
@@ -162,8 +177,8 @@
                 <a href="sobre.html" class="btn btn-outline-light btn-sm">
                     <i class="fas fa-microscope me-1"></i> Sobre
                 </a>
-                <a href="https://wa.me/5541984512660" target="_blank" class="btn btn-outline-success btn-sm text-white border-success">
-                    <i class="fab fa-whatsapp me-1 text-success"></i> (41) 98451-2660
+                <a href="https://wa.me/5541984512660" target="_blank" rel="noopener noreferrer" class="btn btn-outline-success btn-sm text-white border-success">
+                    <i class="fab fa-whatsapp me-1 text-success"></i> WhatsApp
                 </a>
                 <a href="admin.html" class="btn btn-outline-secondary btn-sm text-light">
                     Área Técnica
@@ -176,7 +191,7 @@
     <div class="hero-banner">
         <div class="container">
             <h2 class="fw-bold mb-2">Acompanhe sua Ordem de Serviço</h2>
-            <p class="text-light-50 mb-0">Consulte o status do reparo do seu celular em tempo real com transparência e garantia.</p>
+            <p class="text-light-50 mb-0">Consulte o status do reparo do seu computador, periférico ou celular em tempo real com transparência e garantia.</p>
         </div>
     </div>
 
@@ -190,14 +205,14 @@
                         <label for="inputNumeroOS" class="form-label fw-bold small text-muted text-uppercase">Número da OS ou Telefone do Cliente:</label>
                         <div class="input-group mb-2">
                             <span class="input-group-text bg-light"><i class="fas fa-receipt text-muted"></i></span>
-                            <input type="text" class="form-control form-control-lg" id="inputNumeroOS" placeholder="Ex: OS-2026-0001 ou (41) 98451-2660" required>
-                            <button type="submit" class="btn btn-danger px-4 fw-bold" id="btnBuscar">
+                            <input type="text" class="form-control form-control-lg" id="inputNumeroOS" placeholder="Ex: OS-2026-0001 ou (11) 91864-2660" required>
+                            <button type="submit" class="btn btn-lab-primary px-4 fw-bold" id="btnBuscar">
                                 <i class="fas fa-search me-1"></i> Consultar
                             </button>
                         </div>
                         <div class="d-flex justify-content-between align-items-center mt-2">
                             <span class="text-muted small">Digite o número impresso no comprovante entregue pela loja.</span>
-                            <a href="https://fazhoje.com/aentech/" class="small text-decoration-none text-danger fw-semibold">
+                            <a href="https://fazhoje.com/aentech/" class="small text-decoration-none text-lab-accent fw-semibold">
                                 <i class="fas fa-arrow-left me-1"></i> Voltar ao site
                             </a>
                         </div>
@@ -212,7 +227,7 @@
                     <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 border-bottom pb-3 mb-3">
                         <div>
                             <span class="text-muted small text-uppercase fw-semibold">ORDEM DE SERVIÇO</span>
-                            <h3 class="fw-bold mb-0 text-danger" id="resNumeroOS">OS-XXXX</h3>
+                            <h3 class="fw-bold mb-0 text-lab-accent" id="resNumeroOS">OS-XXXX</h3>
                             <div class="small text-muted mt-1" id="resDataEntrada">Entrada: --/--/----</div>
                         </div>
                         <div class="text-end">
@@ -248,7 +263,7 @@
                     <div class="row g-3 mb-4">
                         <div class="col-md-6">
                             <div class="p-3 bg-light rounded border h-100">
-                                <h6 class="fw-bold mb-2 text-dark"><i class="fas fa-mobile-screen me-2 text-danger"></i>Dados do Aparelho</h6>
+                                <h6 class="fw-bold mb-2 text-dark"><i class="fas fa-laptop me-2 text-lab-accent"></i>Dados do Equipamento</h6>
                                 <p class="mb-1 small"><strong>Modelo:</strong> <span id="resModelo">-</span></p>
                                 <p class="mb-1 small"><strong>Cor:</strong> <span id="resCor">-</span></p>
                                 <p class="mb-1 small"><strong>IMEI 1:</strong> <span id="resIMEI">-</span></p>
@@ -290,10 +305,9 @@
     <!-- FOOTER -->
     <footer>
         <div class="container text-center">
-            <p class="mb-1 fw-bold text-white">AENTECH — Assistência Técnica Especializada</p>
+            <p class="mb-1 fw-bold text-white">AENTECH — Reparação e Manutenção de Computadores, Periféricos e Dispositivos Móveis (CNAE 9511-8/00)</p>
             <p class="mb-1 text-light">Razão Social: <strong>70.188.303 ANTENOR JOSE PAULISTA NETO</strong> • CNPJ: <strong>70.188.303/0001-65</strong></p>
-            <p hidden class="mb-1">Rua João Rafael, 381/383, Jardim Industrial, Ourinhos - SP, CEP 19911-291</p>
-            <p class="mb-2 text-white-50 small">Atendimento de Segunda a Sábado das 09h às 19h | WhatsApp: (41) 98451-2660</p>
+            <p class="mb-2 text-white-50 small">Atendimento em São Paulo, Grande ABC e Região Metropolitana | Seg a Sáb das 09h às 19h | Telefone: <a href="tel:+5511918642660" class="text-white-50 text-decoration-none">(11) 91864-2660</a> | <a href="https://wa.me/5541984512660" target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-none"><i class="fab fa-whatsapp me-1 text-success"></i>Falar no WhatsApp</a></p>
             <div class="small">
                 <a href="index.html" class="text-light text-decoration-none me-3"><i class="fas fa-home me-1"></i>Início</a>
                 <a href="sobre.html" class="text-light text-decoration-none me-3"><i class="fas fa-microscope me-1"></i>Sobre a Aentech</a>

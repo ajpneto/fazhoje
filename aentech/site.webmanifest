@@ -1,11 +1,11 @@
 {
-  "name": "AENTECH — Assistência Técnica de Celulares e Tablets",
+  "name": "AENTECH — Reparação de Computadores, Periféricos e Celulares",
   "short_name": "AENTECH",
-  "description": "Assistência técnica especializada em conserto de celulares e tablets em Ourinhos - SP.",
+  "description": "Reparação e manutenção de computadores e equipamentos periféricos (CNAE 9511-8/00), notebooks, celulares e tablets em São Paulo, Grande ABC e Região Metropolitana.",
   "start_url": "/aentech/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#0A2540",
+  "theme_color": "#2B3035",
   "icons": [
     {
       "src": "../static/android-chrome-192x192.png",

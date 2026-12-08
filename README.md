@@ -13,16 +13,17 @@ Aplicação web estática em **HTML5**, **Tailwind CSS**, **Bootstrap 5** e **Ja
   - Seção de Contato integrada via Formspree com rastreamento no Google Analytics e botões diretos de e-mail e WhatsApp.
 - **Assistência Técnica AENTECH (`/aentech/`):**
   - Subdomínio/caminho dedicado em `https://fazhoje.com/aentech/`.
-  - Página completa de assistência técnica de celulares e tablets em Ourinhos - SP.
+  - Atividade principal: **CNAE 9511-8/00 — Reparação e manutenção de computadores e de equipamentos periféricos**, além de notebooks, smartphones e tablets na capital São Paulo, Grande ABC e Região Metropolitana (Grande São Paulo).
   - **Página Dedicada "Sobre a Aentech" (`/aentech/sobre.html`):** Apresenta o rigor científico e trajetória acadêmica de ponta de **Antenor Paulista Neto** — Mestre, Doutor (UFABC) e pesquisador Pós-Doutor pela Unicamp (FEEC/Cepetro).
   - **Consulta Pública de OS (`/aentech/consultar-os.html`):** Rastreamento de status de reparo em tempo real sem necessidade de login.
   - **Painel Administrativo (`/aentech/admin.html`) & Emissão de OS (`/aentech/ordem-de-servico.html`).**
   - Barra de navegação unificada com links cruzados entre Início, Serviços, Sobre, Consultar OS e FazHoje.com.
-  - Diagnóstico em 1h, tabela de serviços, depoimentos e botão WhatsApp de orçamento rápido.
-  - **Dados Oficiais do CCMEI (Rodapé e Documentos):**
+  - Diagnóstico gratuito, tabela de serviços, depoimentos e contato rápido via Telefone `(11) 91864-2660` e WhatsApp.
+  - **Dados Oficiais (Rodapé e Documentos):**
     - **Razão Social:** 70.188.303 ANTENOR JOSE PAULISTA NETO
     - **CNPJ:** 70.188.303/0001-65
-    - **Endereço:** Rua João Rafael, 381/383, Jardim Industrial, Ourinhos - SP, CEP 19911-291
+    - **CNAE Principal:** 9511-8/00 — Reparação e manutenção de computadores e de equipamentos periféricos
+    - **Área de Atuação:** São Paulo, Grande ABC e Região Metropolitana (Grande São Paulo)
 - **Redirecionamento SEO (`/aentec/`):**
   - Mantido redirecionamento 301/meta-refresh para manter compatibilidade e não quebrar links antigos ou indexações prévias.
 
@@ -38,7 +39,7 @@ Aplicação web estática em **HTML5**, **Tailwind CSS**, **Bootstrap 5** e **Ja
   - `sitemap.xml` atualizado com as URLs canônicas `https://fazhoje.com/` e `https://fazhoje.com/aentech/`.
   - `robots.txt` permitindo indexação total e apontando para o sitemap.
 - **Open Graph & Twitter Cards:**
-  - Imagem consistente em alta resolução (`static/aentech-card.jpg`) configurada para cards e compartilhamento no WhatsApp, Facebook e Twitter.
+  - Imagem do laboratório em alta resolução (`static/laboratorio.jpeg`) configurada para cards e compartilhamento no WhatsApp, Facebook e Twitter.
 - **PWA & Webmanifests:**
   - `site.webmanifest` na raiz e `aentech/site.webmanifest` no subdomínio.
 
@@ -64,7 +65,7 @@ Aplicação web estática em **HTML5**, **Tailwind CSS**, **Bootstrap 5** e **Ja
 │   │   └── style.css       # Estilos CSS
 │   ├── js/
 │   │   └── main.js        # Scripts JS e eventos GA4
-│   ├── aentech-card.jpg    # Imagem consistente de assistência técnica de celulares
+│   ├── laboratorio.jpeg    # Imagem oficial do laboratório técnico AENTECH
 │   ├── og-brand.png        # Imagem institucional de marca
 │   ├── favicon.ico
 │   ├── favicon-16x16.png
